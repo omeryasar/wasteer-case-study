@@ -1,0 +1,17 @@
+# macOS / Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Local-only notes & build intermediates (not part of repo submission)
+presentation/speaker_notes.md
+presentation/slides.html
+presentation/assets/
+docs/labeling_guideline.html
+scripts/build_guideline_visuals.py
+scripts/build_presentation_assets.py
+scripts/render_qa_overlays.py
