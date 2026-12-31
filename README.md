@@ -29,7 +29,7 @@ wasteer_case_study/
 ├── tests/
 │   └── test_validate_dataset.py       # 7 unit tests verifying validator error/warning rules
 └── presentation/
-    └── slides.pdf                     # 8-slide widescreen engineering presentation
+    └── slides.pdf                     # 9-slide widescreen engineering presentation
 ```
 
 ---
@@ -86,4 +86,4 @@ python scripts/annotate_tool.py --dataset dataset --port 8765
 1. **Dataset & Config**: `dataset/` with standard YOLO train/val layout, `dataset/dataset.yaml`, and `dataset/sources.csv`.
 2. **Labeling Guideline (v1.1)**: `docs/labeling_guideline.md` and `docs/labeling_guideline.pdf`.
 3. **Automated Validator & Tests**: `validate_dataset.py`, `requirements.txt`, and `tests/test_validate_dataset.py`.
-4. **Presentation**: `presentation/slides.pdf` (8-slide engineering walkthrough).
+4. **Presentation**: `presentation/slides.pdf` (9-slide engineering walkthrough).
