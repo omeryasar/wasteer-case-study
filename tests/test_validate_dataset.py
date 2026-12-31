@@ -4,7 +4,7 @@ Uses temporary synthetic YOLO datasets to verify that every structural, image,
 geometric, quality, and leakage check fires accurately.
 
 Run with:
-    python3 -m unittest discover -s tests -v
+    python -m unittest discover -s tests -v
 """
 
 from __future__ import annotations

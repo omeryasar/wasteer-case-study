@@ -58,25 +58,25 @@ pip install -r requirements.txt
 
 ### 2. Run Automated Dataset Validation
 ```bash
-python3 validate_dataset.py --dataset dataset
+python validate_dataset.py --dataset dataset
 ```
 Optional CI flags:
 ```bash
 # Export JSON audit report and fail on warnings as well as errors
-python3 validate_dataset.py --dataset dataset --json-report report.json --strict
+python validate_dataset.py --dataset dataset --json-report report.json --strict
 
 # Tune geometry thresholds via CLI flags
-python3 validate_dataset.py --dataset dataset --min-box-px 16 --max-aspect-ratio 12.0 --dup-iou 0.90
+python validate_dataset.py --dataset dataset --min-box-px 16 --max-aspect-ratio 12.0 --dup-iou 0.90
 ```
 
 ### 3. Run Unit Tests (Synthetic Broken Dataset Fixtures)
 ```bash
-python3 -m unittest discover -s tests -v
+python -m unittest discover -s tests -v
 ```
 
 ### 4. Inspect or Edit Annotations Locally
 ```bash
-python3 scripts/annotate_tool.py --dataset dataset --port 8765
+python scripts/annotate_tool.py --dataset dataset --port 8765
 ```
 
 ---

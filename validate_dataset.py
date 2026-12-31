@@ -6,8 +6,8 @@ image health, train/val leakage, annotation geometry, and common quality issues,
 then prints a concise summary report (and optional JSON export for CI pipelines).
 
 Usage:
-    python3 validate_dataset.py --dataset dataset
-    python3 validate_dataset.py --dataset dataset --json-report report.json --strict
+    python validate_dataset.py --dataset dataset
+    python validate_dataset.py --dataset dataset --json-report report.json --strict
 """
 
 from __future__ import annotations

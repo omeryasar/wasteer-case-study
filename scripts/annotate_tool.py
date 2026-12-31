@@ -6,7 +6,7 @@ Reads images from dataset/images/{train,val} and reads/writes standard YOLO
 .txt labels directly to dataset/labels/{train,val}.
 
 Usage:
-    python3 scripts/annotate_tool.py --dataset dataset --port 8765
+    python scripts/annotate_tool.py --dataset dataset --port 8765
 """
 
 import argparse

@@ -70,4 +70,4 @@ Any sealed or formerly pressurized metallic vessel designed to store compressed 
 ## 6. Annotation Format & Quality Checklist
 
 - **Format**: Standard YOLO text file (`<image_stem>.txt`), one object per line: `<class_id> <x_center> <y_center> <width> <height>` normalized to `[0.0, 1.0]`, UTF-8 encoded.
-- **Pre-Submission Gate**: Every dataset change must pass `python3 validate_dataset.py --dataset dataset` with zero errors (valid pairing, positive/in-bounds boxes, no corrupt images, no duplicate boxes, and no train/val image leakage).
+- **Pre-Submission Gate**: Every dataset change must pass `python validate_dataset.py --dataset dataset` with zero errors (valid pairing, positive/in-bounds boxes, no corrupt images, no duplicate boxes, and no train/val image leakage).
